@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "dayjs": "^1.11.10",
-    "hono": "^4.0.0"
+    "hono": "^5.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.0.0",
